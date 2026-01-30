@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рассылка - Специальное предложение</title>
+    <style>
+        /* Общие стили для поддержки email клиентов */
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap');
+        
+        /* Сброс стилей для email клиентов */
+        body, table, td, div, p, a {
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+            margin: 0;
+            padding: 0;
+        }
+        
+        table, td {
+            border-collapse: collapse;
+        }
+        
+        img {
+            -ms-interpolation-mode: bicubic;
+            border: 0;
+            height: auto;
+            line-height: 100%;
+            outline: none;
+            text-decoration: none;
+        }
+        
+        
+        /* Основные стили */
+        body {
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f7fa;
+            font-family: 'Open Sans', Arial, sans-serif;
+            color: #333333;
+            line-height: 1.6;
+        }
+        
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+        
+        /* Стили для мобильных устройств */
+        @media screen and (max-width: 600px) {
+            .email-container {
+                width: 100% !important;
+            }
+            
+            .mobile-padding {
+                padding-left: 20px !important;
+                padding-right: 20px !important;
+            }
+            
+            .mobile-center {
+                text-align: center !important;
+            }
+            
+            .mobile-stack {
+                display: block !important;
+                width: 100% !important;
+            }
+            
+            .img-responsive {
+                width: 100% !important;
+                height: auto !important;
+            }
+            
+            .mobile-hide {
+                display: none !important;
+            }
+            
+            .mobile-spacer {
+                height: 20px !important;
+            }
+            
+            .mobile-font-large {
+                font-size: 26px !important;
+                line-height: 1.3 !important;
+            }
+            
+            .mobile-font-medium {
+                font-size: 18px !important;
+            }
+            
+            .mobile-button {
+                width: 90% !important;
+                padding: 14px 10px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    
+    <table class="email-container" align="center" cellpadding="0" cellspacing="0" border="0" width="100%" style="max-width: 600px;">
+        <!-- Шапка письма -->
+        <tr>
+            <td bgcolor="#2c3e50" style="padding: 25px 30px;" class="mobile-padding">
+                <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td width="60%" style="text-align: left;" class="mobile-center">
+                            <a href="#" style="text-decoration: none; color: #ffffff; font-family: 'Montserrat', Arial, sans-serif; font-size: 24px; font-weight: 700;">
+                                Nona<span style="color: #1abc9c;">Exsample</span>
+                            </a>
+                        </td>
+                        <td width="40%" style="text-align: right;" class="mobile-center mobile-hide">
+                            <span style="color: #ecf0f1; font-size: 14px;">January 30 2026</span>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        
+ 
+        <tr>
+            <td bgcolor="#34495e" style="padding: 0;">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Специальное предложение" width="600" height="300" class="img-responsive" style="display: block; width: 100%; max-width: 600px; height: auto;">
+                <div style="padding: 40px 30px; text-align: center;" class="mobile-padding">
+                    <h1 class="mobile-font-large" style="color: #ffffff; font-family: 'Montserrat', Arial, sans-serif; font-size: 32px; font-weight: 700; margin: 0 0 15px;">
+                        Специальное предложение для вас
+                    </h1>
+                    <p style="color: #ecf0f1; font-size: 18px; margin: 0 0 25px;" class="mobile-font-medium">
+                        Только этой осенью получите скидку 30% на все услуги
+                    </p>
+                    <a href="#" style="background-color: #1abc9c; color: #ffffff; text-decoration: none; padding: 16px 32px; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-weight: 600; font-size: 16px; display: inline-block;" class="mobile-button">
+                        Получить предложение
+                    </a>
+                </div>
+            </td>
+        </tr>
+        
+
+        <tr>
+            <td style="padding: 50px 30px 30px;" class="mobile-padding">
+                <h2 style="color: #2c3e50; font-family: 'Montserrat', Arial, sans-serif; font-size: 26px; font-weight: 700; text-align: center; margin: 0 0 30px;">
+                    Почему выбирают нас
+                </h2>
+                
+                <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top: 30px;">
+                    <tr>
+                        <td width="33%" class="mobile-stack" style="padding-bottom: 20px;">
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td style="text-align: center; padding-bottom: 15px;">
+                                        <div style="background-color: #f8f9fa; border-radius: 50%; width: 80px; height: 80px; display: inline-flex; align-items: center; justify-content: center;">
+                                            <span style="color: #1abc9c; font-size: 32px;">✓</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="text-align: center;">
+                                        <h3 style="color: #2c3e50; font-family: 'Montserrat', Arial, sans-serif; font-size: 18px; font-weight: 600; margin: 0 0 10px;">
+                                            Высокое качество
+                                        </h3>
+                                        <p style="color: #7f8c8d; font-size: 14px; line-height: 1.5; padding: 0 10px;">
+                                            Мы гарантируем высокое качество всех наших услуг и продуктов
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        
+                        <td width="33%" class="mobile-stack" style="padding-bottom: 20px;">
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td style="text-align: center; padding-bottom: 15px;">
+                                        <div style="background-color: #f8f9fa; border-radius: 50%; width: 80px; height: 80px; display: inline-flex; align-items: center; justify-content: center;">
+                                            <span style="color: #1abc9c; font-size: 32px;">⏱</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="text-align: center;">
+                                        <h3 style="color: #2c3e50; font-family: 'Montserrat', Arial, sans-serif; font-size: 18px; font-weight: 600; margin: 0 0 10px;">
+                                            Быстрые сроки
+                                        </h3>
+                                        <p style="color: #7f8c8d; font-size: 14px; line-height: 1.5; padding: 0 10px;">
+                                            Выполняем работу в сжатые сроки без потери качества
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        
+                        <td width="33%" class="mobile-stack" style="padding-bottom: 20px;">
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td style="text-align: center; padding-bottom: 15px;">
+                                        <div style="background-color: #f8f9fa; border-radius: 50%; width: 80px; height: 80px; display: inline-flex; align-items: center; justify-content: center;">
+                                            <span style="color: #1abc9c; font-size: 32px;">⭐</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="text-align: center;">
+                                        <h3 style="color: #2c3e50; font-family: 'Montserrat', Arial, sans-serif; font-size: 18px; font-weight: 600; margin: 0 0 10px;">
+                                            Поддержка 24/7
+                                        </h3>
+                                        <p style="color: #7f8c8d; font-size: 14px; line-height: 1.5; padding: 0 10px;">
+                                            Наша команда поддержки всегда готова помочь вам
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        
+ 
+        <tr>
+            <td bgcolor="#f8f9fa" style="padding: 40px 30px;" class="mobile-padding">
+                <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td width="60%" class="mobile-stack" style="vertical-align: middle;">
+                            <div style="padding-right: 20px;" class="mobile-padding">
+                                <h2 style="color: #2c3e50; font-family: 'Montserrat', Arial, sans-serif; font-size: 24px; font-weight: 700; margin: 0 0 15px;">
+                                    Ограниченное предложение
+                                </h2>
+                                <p style="color: #7f8c8d; font-size: 16px; margin: 0 0 20px;">
+                                    Акция действует только до 30 сентября. Успейте воспользоваться выгодными условиями!
+                                </p>
+                            </div>
+                        </td>
+                        <td width="40%" class="mobile-stack" style="vertical-align: middle; text-align: center;">
+                            <div style="background-color: #e74c3c; color: #ffffff; padding: 20px; border-radius: 10px; display: inline-block;">
+                                <div style="font-family: 'Montserrat', Arial, sans-serif; font-size: 32px; font-weight: 700; line-height: 1;">
+                                    30%
+                                </div>
+                                <div style="font-size: 14px; margin-top: 5px;">
+                                    СКИДКА
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        
+
+        <tr>
+            <td style="padding: 50px 30px 30px;" class="mobile-padding">
+                <h2 style="color: #2c3e50; font-family: 'Montserrat', Arial, sans-serif; font-size: 26px; font-weight: 700; text-align: center; margin: 0 0 30px;">
+                    Отзывы клиентов
+                </h2>
+                
+                <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td width="50%" class="mobile-stack" style="padding-bottom: 30px;">
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td style="background-color: #f8f9fa; border-radius: 10px; padding: 25px;">
+                                        <p style="color: #7f8c8d; font-style: italic; font-size: 15px; line-height: 1.6; margin: 0 0 20px;">
+                                            "Отличный сервис! Быстро выполнили заказ, качество на высоте. Обязательно буду обращаться еще."
+                                        </p>
+                                        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td width="60">
+                                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Иван" width="50" height="50" style="border-radius: 50%;">
+                                                </td>
+                                                <td style="vertical-align: middle; padding-left: 10px;">
+                                                    <div style="font-family: 'Montserrat', Arial, sans-serif; font-weight: 600; color: #2c3e50;">Анна К.</div>
+                                                    <div style="color: #95a5a6; font-size: 13px;">Клиент 2 года</div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        
+                        <td width="50%" class="mobile-stack" style="padding-bottom: 30px;">
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td style="background-color: #f8f9fa; border-radius: 10px; padding: 25px;">
+                                        <p style="color: #7f8c8d; font-style: italic; font-size: 15px; line-height: 1.6; margin: 0 0 20px;">
+                                            "Профессиональный подход, внимательность к деталям. Рекомендую всем, кто ищет надежного партнера."
+                                        </p>
+                                        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                            <tr>
+                                                <td width="60">
+                                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Иван" width="50" height="50" style="border-radius: 50%;">
+                                                </td>
+                                                <td style="vertical-align: middle; padding-left: 10px;">
+                                                    <div style="font-family: 'Montserrat', Arial, sans-serif; font-weight: 600; color: #2c3e50;">Иван С.</div>
+                                                    <div style="color: #95a5a6; font-size: 13px;">Клиент 1 год</div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        
+
+        <tr>
+            <td bgcolor="#34495e" style="padding: 50px 30px; text-align: center;" class="mobile-padding">
+                <h2 style="color: #ffffff; font-family: 'Montserrat', Arial, sans-serif; font-size: 28px; font-weight: 700; margin: 0 0 15px;">
+                    Готовы начать?
+                </h2>
+                <p style="color: #ecf0f1; font-size: 18px; margin: 0 0 30px;">
+                    Свяжитесь с нами сегодня и получите бесплатную консультацию
+                </p>
+                <a href="#" style="background-color: #1abc9c; color: #ffffff; text-decoration: none; padding: 16px 40px; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-weight: 600; font-size: 16px; display: inline-block;" class="mobile-button">
+                    Связаться с нами
+                </a>
+            </td>
+        </tr>
+        
+  
+        <tr>
+            <td bgcolor="#2c3e50" style="padding: 30px;" class="mobile-padding">
+                <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                        <td style="text-align: center;">
+                            <a href="#" style="text-decoration: none; color: #ffffff; font-family: 'Montserrat', Arial, sans-serif; font-size: 20px; font-weight: 700; margin-bottom: 20px; display: inline-block;">
+                              Nona<span style="color: #1abc9c;"> Show</span>
+                            </a>
+                            
+                            <p style="color: #bdc3c7; font-size: 14px; margin: 0 0 20px;">
+                                Мы создаем лучшие решения для вашего бизнеса
+                            </p>
+                            
+                          
+                            <table cellpadding="0" cellspacing="0" border="0" align="center" style="margin: 20px auto;">
+                                <tr>
+                                    <td style="padding: 0 8px;">
+                                        <a href="#" style="display: inline-block; background-color: #3b5998; color: #ffffff; width: 36px; height: 36px; border-radius: 50%; text-align: center; line-height: 36px; text-decoration: none;">
+                                            f
+                                        </a>
+                                    </td>
+                                    <td style="padding: 0 8px;">
+                                        <a href="#" style="display: inline-block; background-color: #1da1f2; color: #ffffff; width: 36px; height: 36px; border-radius: 50%; text-align: center; line-height: 36px; text-decoration: none;">
+                                            t
+                                        </a>
+                                    </td>
+                                    <td style="padding: 0 8px;">
+                                        <a href="#" style="display: inline-block; background-color: #0077b5; color: #ffffff; width: 36px; height: 36px; border-radius: 50%; text-align: center; line-height: 36px; text-decoration: none;">
+                                            in
+                                        </a>
+                                    </td>
+                                    <td style="padding: 0 8px;">
+                                        <a href="#" style="display: inline-block; background-color: #e4405f; color: #ffffff; width: 36px; height: 36px; border-radius: 50%; text-align: center; line-height: 36px; text-decoration: none;">
+                                            ig
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <p style="color: #95a5a6; font-size: 12px; margin: 0 0 10px;">
+                                © 2026 BrandLogo. Все права защищены.
+                            </p>
+                            <p style="color: #95a5a6; font-size: 12px; margin: 0 0 10px;">
+                                <a href="#" style="color: #95a5a6; text-decoration: underline;">Отписаться от рассылки</a>
+                            </p>
+                            <p style="color: #95a5a6; font-size: 12px; margin: 0;">
+                                Адрес: г. Москва, ул. Примерная, д. 1
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    
+</body>
+</html>
